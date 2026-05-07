@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudySync</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fffaf5;color:#333;line-height:1.6}
+header{padding:1.5rem 8%;display:flex;justify-content:space-between;align-items:center;background:rgba(255,250,245,.95);position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.logo{font-size:1.8rem;font-weight:bold;color:#f27c52}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:5rem 8%;background:linear-gradient(135deg,#fff4eb,#ffe8e0,#ffeef3)}
+.hero-text{max-width:550px}
+.hero h1{font-size:3rem;color:#3a2a26;margin-bottom:1rem}
+.hero p{font-size:1.15rem;margin-bottom:2rem;color:#5a4b47}
+.btn{background:#f27c52;color:#fff;padding:1rem 2rem;border:none;border-radius:30px;text-decoration:none;font-weight:bold;cursor:pointer;transition:.3s}
+.btn:hover{background:#e86b42}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;padding:3rem 8%;background:#fff}
+.stat{text-align:center;padding:1.5rem;background:#fff8f3;border-radius:18px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.stat h2{color:#f27c52}
+section{padding:5rem 8%}
+.section-title{text-align:center;font-size:2.2rem;margin-bottom:3rem;color:#3a2a26}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem}
+.card{background:#fff;padding:2rem;border-radius:20px;box-shadow:0 8px 30px rgba(0,0,0,.06)}
+.steps{display:flex;flex-wrap:wrap;gap:2rem;justify-content:center}
+.step{background:#fff8f3;padding:2rem;border-radius:20px;max-width:280px;text-align:center}
+.testimonial{background:#ffeef3;text-align:center;padding:4rem 8%;font-style:italic}
+.signup{text-align:center;background:#fff4eb}
+input{padding:1rem;width:280px;border:1px solid #ddd;border-radius:30px;margin-right:1rem}
+footer{background:#3a2a26;color:#fff;padding:2rem 8%;text-align:center}
+.problem{background:#fff8f3;text-align:center}
+.extra{background:#fff;text-align:center}
+@media(max-width:768px){.hero h1{font-size:2.2rem}input{width:100%;margin:0 0 1rem 0}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">StudySync</div>
+<a href="#signup" class="btn">Join Beta</a>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Study Smarter. Stress Less.</h1>
+<p>The AI-powered academic planning platform helping final-year students stay organised, focused, and ahead of every deadline.</p>
+<a href="#signup" class="btn">Get Early Access</a>
+</div>
+</section>
+
+<section class="stats">
+<div class="stat"><h2>78%</h2><p>Students feel overwhelmed</p></div>
+<div class="stat"><h2>4.6/5</h2><p>Prototype satisfaction</p></div>
+<div class="stat"><h2>83%</h2><p>Task completion rate</p></div>
+<div class="stat"><h2>1,200+</h2><p>Beta signups projected</p></div>
+</section>
+
+<section class="problem">
+<h2 class="section-title">The Problem</h2>
+<p>Students juggle multiple deadlines, fragmented apps, and constant stress. Existing tools either feel too generic or too complex to maintain.</p>
+</section>
+
+<section>
+<h2 class="section-title">Our Solution</h2>
+<div class="cards">
+<div class="card"><h3>AI Revision Planner</h3><p>Smart scheduling based on deadlines and workload.</p></div>
+<div class="card"><h3>Adaptive Prioritisation</h3><p>Automatically recalculates your plan when things change.</p></div>
+<div class="card"><h3>Progress Analytics</h3><p>Track consistency, focus, and revision performance.</p></div>
+</div>
+</section>
+
+<section class="extra">
+<h2 class="section-title">How It Works</h2>
+<div class="steps">
+<div class="step"><h3>1. Add Deadlines</h3><p>Import coursework and exam dates.</p></div>
+<div class="step"><h3>2. Let AI Plan</h3><p>StudySync builds your adaptive revision schedule.</p></div>
+<div class="step"><h3>3. Stay on Track</h3><p>Follow daily prompts and monitor progress.</p></div>
+</div>
+</section>
+
+<section class="testimonial">
+<p>“StudySync helped me stop cramming and finally feel in control of my final-year workload.”</p>
+<strong>— Sarah, Business Management Student</strong>
+</section>
+
+<section class="signup" id="signup">
+<h2 class="section-title">Join the Beta</h2>
+<input type="email" id="email" placeholder="Enter your university email">
+<button class="btn" onclick="signup()">Sign Up</button>
+<p id="message"></p>
+</section>
+
+<footer>
+<p>© 2026 StudySync | Smarter Academic Success</p>
+</footer>
+
+<script>
+function signup(){
+const email=document.getElementById('email').value;
+const msg=document.getElementById('message');
+if(email.includes('@')){msg.innerHTML='Thanks for joining StudySync beta!';}
+else{msg.innerHTML='Please enter a valid email.';}
+}
+</script>
+</body>
+</html>
